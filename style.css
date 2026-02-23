@@ -1,0 +1,613 @@
+:root {
+    --bg-color: #ffffff;
+    --hero-bg: #efecea;
+    --text-color: #1a1b1f;
+    --secondary-text: #666666;
+    --accent-color: #000000;
+    --white: #ffffff;
+    --font-sans: 'Outfit', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+    --container-width: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Header Styles */
+header {
+    background-color: var(--white);
+    padding: 25px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 0.95rem;
+    font-weight: 400;
+    transition: opacity 0.3s ease;
+}
+
+nav ul li a:hover {
+    opacity: 0.6;
+}
+
+.btn-template {
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: opacity 0.3s ease;
+}
+
+.btn-template:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section Styles */
+.hero {
+    background-color: var(--white);
+}
+
+.hero-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 80vh;
+}
+
+.hero-content {
+    background-color: var(--hero-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10% 15% 10% 10%;
+}
+
+.subheading {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--secondary-text);
+    margin-bottom: 30px;
+}
+
+.hero-content h1 {
+    font-size: 4.5rem;
+    font-weight: 500;
+    line-height: 1.05;
+    margin-bottom: 40px;
+    letter-spacing: -0.01em;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: var(--secondary-text);
+    line-height: 1.6;
+    margin-bottom: 50px;
+}
+
+.read-more {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--text-color);
+    width: fit-content;
+    padding-bottom: 2px;
+}
+
+.hero-image-container {
+    overflow: hidden;
+}
+
+.hero-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Our Firm Section */
+.our-firm {
+    padding: 120px 0;
+    background-color: var(--white);
+}
+
+.firm-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 100px;
+}
+
+.firm-title h2 {
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.firm-text {
+    font-size: 1.25rem;
+    color: var(--text-color);
+}
+
+.firm-text p {
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Featured Project Sections (Reeding House & Marble Staircase) */
+.featured-project {
+    padding-bottom: 0px;
+    margin-bottom: 120px;
+    background-color: var(--white);
+}
+
+.project-container,
+.project-container-mini {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.project-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-overlay {
+    position: absolute;
+    bottom: 12%;
+    max-width: 320px;
+    background-color: transparent;
+}
+
+.overlay-right {
+    right: 5%;
+}
+
+.overlay-left {
+    left: 5%;
+}
+
+.project-sub {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--secondary-text);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.project-overlay p {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    color: var(--text-color);
+}
+
+/* Our Process Section */
+.our-process {
+    padding: 20px 0 150px;
+    background-color: var(--white);
+}
+
+.process-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.process-header h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+.process-item {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.process-icon {
+    width: 70px;
+    height: 70px;
+    background-color: #333;
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.process-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.process-item h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.process-item p {
+    font-size: 1rem;
+    color: var(--secondary-text);
+    line-height: 1.6;
+    max-width: 300px;
+}
+
+/* Happy Customers Section */
+.happy-customers {
+    padding: 100px 0;
+    background-color: #3e3c3a;
+    color: var(--white);
+}
+
+.customer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.customer-text h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.customer-text p {
+    font-size: 1.1rem;
+    color: #bdbdbd;
+    max-width: 450px;
+}
+
+.subheading.white {
+    color: #bdbdbd;
+}
+
+.customer-logos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.logo-item {
+    font-size: 1.5rem;
+    font-weight: 600;
+    opacity: 0.9;
+    letter-spacing: -0.02em;
+}
+
+/* Projects Grid Section */
+.projects-grid-section {
+    padding: 120px 0;
+    background-color: #f7f7f7;
+}
+
+.projects-header {
+    text-align: left;
+    margin-bottom: 60px;
+}
+
+.projects-header h2 {
+    font-size: 2.8rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.projects-header p {
+    font-size: 1.25rem;
+    color: var(--secondary-text);
+    max-width: 500px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.grid-card {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+}
+
+.grid-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.05);
+    /* Very subtle overlay */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-sub {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--secondary-text);
+    margin-bottom: 10px;
+}
+
+.card-overlay h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.btn-read {
+    margin-top: auto;
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 10px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    width: fit-content;
+}
+
+.center-btn {
+    text-align: center;
+}
+
+.btn-all {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    text-decoration: none;
+    border-bottom: 1px solid var(--text-color);
+    padding-bottom: 5px;
+}
+
+/* Team Section Styles */
+.team-section {
+    padding: 120px 0;
+    background-color: var(--white);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+}
+
+.team-intro h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.team-intro p {
+    font-size: 1.1rem;
+    color: var(--secondary-text);
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.see-team {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--text-color);
+    padding-bottom: 5px;
+}
+
+.team-members {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 40px;
+}
+
+.team-member {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.team-member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.member-info h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.member-info p {
+    font-size: 0.95rem;
+    color: var(--secondary-text);
+}
+
+/* CTA Section Styles */
+.cta-section {
+    padding: 100px 0;
+    background-color: #cdc2b1;
+    /* Beige background from screenshot */
+    color: var(--text-color);
+}
+
+.cta-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.cta-content {
+    max-width: 600px;
+}
+
+.cta-content h2 {
+    font-size: 3.2rem;
+    font-weight: 500;
+    line-height: 1.1;
+    margin-top: 20px;
+    letter-spacing: -0.02em;
+}
+
+.btn-contact {
+    display: inline-block;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--text-color);
+    padding-bottom: 5px;
+    white-space: nowrap;
+}
+
+/* Site Footer Styles */
+.site-footer {
+    padding: 100px 0 60px;
+    background-color: var(--white);
+    border-top: 1px solid #f0f0f0;
+}
+
+.footer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    letter-spacing: -0.02em;
+}
+
+.footer-meta {
+    font-size: 0.9rem;
+    color: var(--secondary-text);
+    line-height: 1.6;
+}
+
+.footer-meta a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    color: var(--text-color);
+    transition: opacity 0.3s ease;
+}
+
+.social-links a:hover {
+    opacity: 0.6;
+}
+
+/* Responsive Extensions */
+@media (max-width: 991px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .cta-flex {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .cta-content h2 {
+        font-size: 2.5rem;
+    }
+
+    .footer-wrapper {
+        flex-direction: column;
+        gap: 60px;
+    }
+}
+
+@media (max-width: 767px) {
+    .team-members {
+        grid-template-columns: 1fr;
+    }
+
+    .team-member img {
+        width: 80px;
+        height: 80px;
+    }
+}
